@@ -4,7 +4,7 @@
 基礎学習の題材をベースに、MySQLとのデータベース連携を実装しました。
 
 ## 使用技術
-- バックエンド：Java（Servlet / JSP）
+- バックエンド：Java（Servlet / JSP/model/DAO）
 - データベース：MySQL
 - フロントエンド：HTML / CSS / JavaScript
 - 開発環境：Eclipse / Tomcat
