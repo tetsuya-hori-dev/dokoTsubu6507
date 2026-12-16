@@ -4,10 +4,10 @@
 基礎学習の題材をベースに、MySQLとのデータベース連携を実装しました。
 
 ## 使用技術
-- バックエンド：Java（Servlet / JSP/model/DAO）
-- データベース：MySQL
-- フロントエンド：HTML / CSS / JavaScript
-- 開発環境：Eclipse / Tomcat
+- **バックエンド**：Java 21（Servlet / JSP / MVCモデル / DAOパターン）
+- **データベース**：MySQL 8.4（JDBC）
+- **フロントエンド**：HTML5 / CSS3 / JavaScript
+- **開発環境・ツール**：Eclipse / Apache Tomcat 
 
 ## 主な機能
 - つぶやき（テキスト・投稿者名）の投稿・一覧表示機能（最新投稿が上に表示されるよう降順で取得）
